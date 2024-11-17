@@ -1,0 +1,1 @@
+Iremos utilizar o FlutterFlow como ferramenta no-code. Pelo fato do FlutterFlow já possuir o Firebase como banco de dados, iremos utilizar essas duas tecnologias. A principio o aplicativo não será lançado em nenhuma plataforma, porém estamos estudando essa possibilidade.
